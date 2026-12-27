@@ -29,6 +29,7 @@ c3 Jahrgänge
 * 2023 - [37c3](https://github.com/tpo/C3_talks_annotations/blob/master/37c3.md)
 * 2024 - [38c3](https://github.com/tpo/C3_talks_annotations/blob/master/38c3.md)
 * 2025 - [39c3](https://github.com/tpo/C3_talks_annotations/blob/master/39c3.md)
+* 2026 - [40c3](https://github.com/tpo/C3_talks_annotations/blob/master/40c3.md)
 
 Geschichte
 ----------
